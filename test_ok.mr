@@ -1,0 +1,20 @@
+# program Moyenne
+<!-- Calcul de la moyenne -> de trois notes. -->
+## variables
+| nom | type | valeur |
+| --- | --- | --- |
+| notes | real[3] | [0.0, 0.0, 0.0] |
+| i | int | 0 |
+| const seuil | real | 10.0 |
+| titre | string | "Classe \"A\"" |
+## begin
+## while i < 3
+ > "Note :"
+ - read notes[i]
+ - i = i - 1
+## endwhile
+- moyenne = total / 3.0e2
+## if moyenne >= seuil and not (i != 2)
+ > "Admis", 5 div 2
+## endif
+## endprogram

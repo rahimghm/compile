@@ -1,0 +1,13 @@
+# program T
+## variables
+| nom | type | valeur |
+| --- | --- | --- |
+| 12abc | int | 99999999999 |
+- x = 1 @ 2 <!-- mal place -->
+<!-- ok --> - y = 1
+> "abc
+- z = "a\qb"
+- w = 1e13
+- aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa = 1
+- program = 2
+<!-- jamais ferme
